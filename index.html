@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Insignes Protocolaires — Présentation</title>
+  <style>
+    :root{
+      --bg:#ffffff;
+      --accent:#0b3d91;
+      --muted:#4b5563;
+      --gold:#c59d1f;
+      --maxw:1000px;
+      --page-pad:48px;
+      font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-size:17px;
+      line-height:1.6;
+    }
+    html,body{height:100%; margin:0; background:var(--bg); color:#111}
+    .container{max-width:var(--maxw); margin:24px auto; padding:12px}
+
+    /* Slide wrapper */
+    .slide{box-shadow:0 6px 18px rgba(10,10,10,0.08); border-radius:12px; padding:var(--page-pad); margin-bottom:28px; background:#fff}
+
+    /* Page 1 - cover */
+    .cover{display:flex; flex-direction:column; align-items:flex-start; justify-content:center; min-height:420px}
+    .cover .name{font-weight:700; font-size:22px; color:var(--accent); letter-spacing:0.4px}
+    .cover .role{font-style:italic; color:var(--muted); margin-top:6px; font-size:16px}
+    .cover h1{margin:28px 0 6px; font-size:32px; line-height:1.2; font-weight:700; color:#0f172a;}
+    .cover .tagline{font-weight:600; color:#1e293b; font-size:17px}
+    .cover .meta{margin-top:34px; color:var(--muted); font-size:15px; line-height:1.45}
+
+    /* Page content */
+    .section-title{font-size:20px; font-weight:700; color:var(--accent); margin-bottom:14px; letter-spacing:0.3px}
+    ul.clean{padding-left:1.1rem; margin:0; color:#111; font-size:15px; line-height:1.48}
+    ul.clean li{margin:10px 0}
+
+    /* Visuals grid */
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px}
+    .placeholder{height:170px; border:2px dashed #dcdcdc; border-radius:10px; display:flex; align-items:center; justify-content:center; color:var(--muted); font-size:14px}
+    .caption{font-size:14px; color:var(--muted); margin-top:6px}
+
+    /* Contact */
+    .cta{font-weight:600; font-size:16px; color:#0f172a}
+    .contacts{display:flex; gap:22px; flex-wrap:wrap; margin-top:10px}
+    .contacts .item{display:flex; gap:8px; align-items:center; color:var(--muted); font-size:15px}
+    .note{font-size:14px; color:var(--muted); margin-top:22px}
+
+    /* Navigation */
+    .nav{display:flex; gap:8px; justify-content:flex-end; margin-bottom:12px}
+    .btn{background:var(--accent); color:#fff; border:none; padding:8px 12px; border-radius:8px; cursor:pointer; font-size:14px}
+    .btn.ghost{background:transparent; color:var(--accent); border:1px solid rgba(11,61,145,0.18)}
+
+    /* Print-friendly */
+    @media print{
+      body{background:#fff}
+      .nav{display:none}
+      .container{box-shadow:none}
+    }
+
+    /* Responsive small */
+    @media (max-width:520px){
+      .cover h1{font-size:26px}
+      :root{--page-pad:22px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="nav">
+      <button class="btn" onclick="document.getElementById('cover').scrollIntoView({behavior:'smooth'})">Page 1</button>
+      <button class="btn ghost" onclick="document.getElementById('values').scrollIntoView({behavior:'smooth'})">Page 2</button>
+      <button class="btn ghost" onclick="document.getElementById('visuals').scrollIntoView({behavior:'smooth'})">Page 3</button>
+      <button class="btn ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Page 4</button>
+    </div>
+
+    <!-- Page 1: Cover -->
+    <section id="cover" class="slide cover" aria-label="Page de garde">
+      <div class="name">Mohamadou Nourou Touré</div>
+      <div class="role">Cavalier & Fournisseur de Solutions Protocolaires</div>
+
+      <h1>Solutions d’insignes personnalisés pour cérémonies officielles</h1>
+      <div class="tagline">Nom + fonction — Conformes aux standards internationaux</div>
+
+      <div class="meta">
+        <div style="font-weight:600">Contexte : JO 2026 & Fédération des Sports Équestres</div>
+        <div style="margin-top:14px; color:var(--muted)">Document de présentation — Destiné au Président et au Coordinateur</div>
+      </div>
+    </section>
+
+    <!-- Page 2: Values -->
+    <section id="values" class="slide" aria-label="Valeur des insignes">
+      <div class="section-title">Page 2 — Valeur des insignes</div>
+      <ul class="clean">
+        <li>Identification rapide et ordonnée des participants</li>
+        <li>Optimisation de la coordination lors des cérémonies officielles</li>
+        <li>Renforcement de l’image institutionnelle et protocolaire</li>
+        <li>Options de personnalisation : nom, fonction, logo, couleurs</li>
+      </ul>
+    </section>
+
+    <!-- Page 3: Visuals -->
+    <section id="visuals" class="slide" aria-label="Visuels">
+      <div class="section-title">Page 3 — Visuels</div>
+
+      <div class="grid">
+        <div>
+          <img src="image1.jpg" alt="Insigne 1" style="width:100%; height:170px; object-fit:cover; border-radius:10px;">
+          <div class="caption">Exemple : insigne officiel — nom + fonction</div>
+        </div>
+        <div>
+          <img src="image2.jpg" alt="Insigne 2" style="width:100%; height:170px; object-fit:cover; border-radius:10px;">
+          <div class="caption">Exemple : insigne officiel — nom + fonction</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 4: Contact -->
+    <section id="contact" class="slide" aria-label="Contact">
+      <div class="section-title">Page 4 — Contact</div>
+
+      <p class="cta">Je reste à votre disposition pour un échange de 10 minutes afin de présenter les modèles et leurs options de personnalisation.</p>
+
+      <div class="contacts">
+        <div class="item"><strong>📞: 77 811 99 15</strong></div>
+        <div class="item"><strong>✉: mtour753@gmail.com</strong></div>
+      </div>
+
+      <p class="note">« Présentation d’insignes protocolaires – JO 2026 »</p>
+    </section>
+
+  </div>
+
+  <script>
+    document.addEventListener('keydown', function(e){
+      if(e.key>='1' && e.key<='4'){
+        var id = ['cover','values','visuals','contact'][parseInt(e.key)-1];
+        if(id) document.getElementById(id).scrollIntoView({behavior:'smooth'});
+      }
+    });
+  </script>
+</body>
+</html>
